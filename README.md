@@ -90,7 +90,9 @@ AVIK Secure Vault is planned as a modular client-side architecture separating UI
 
 ### Overall System Architecture
 
+
 ```mermaid
+
 flowchart TD
     UI[User Interface] --> FIM[File Import Manager]
     FIM --> FA[File Analyzer]
